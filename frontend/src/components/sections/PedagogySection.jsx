@@ -108,7 +108,7 @@ function PedagogySection() {
             className="mt-3 text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl"
             id="pedagogy-title"
           >
-            How a CS graduate upgrades online tutoring
+            Tools that make online tutoring clearer
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-xs leading-5 text-slate-600 sm:text-sm sm:leading-6">
             Make online learning clearer through visual examples, structured

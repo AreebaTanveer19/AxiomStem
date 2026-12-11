@@ -66,13 +66,13 @@ function TutorProfileCard() {
         </span>
         <div>
           <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-sky-300">
-            Computer Science Graduate
+            5+ Years of Tutoring Experience
           </p>
           <h3 className="mt-1 text-lg font-bold leading-tight sm:text-xl">
-            Punjab University · PUCIT
+            Mathematics &amp; Science Tutor
           </h3>
           <p className="mt-1 text-xs text-slate-300 sm:text-sm">
-            Mathematics &amp; Science Tutor
+            Punjab University · PUCIT
           </p>
         </div>
       </div>
@@ -80,9 +80,8 @@ function TutorProfileCard() {
       <div className="relative my-5 h-px bg-white/10" />
 
       <p className="relative text-sm leading-6 text-slate-300">
-        Computer science taught me to break complex problems into smaller,
-        logical steps. I bring that same structured approach to mathematics and
-        science, helping learners understand the ideas behind each solution.
+        I break complex problems into smaller, logical steps to help learners
+        understand the ideas behind each mathematics and science solution.
       </p>
 
       <div className="relative mt-6 grid grid-cols-2 gap-3">
@@ -138,20 +137,19 @@ function AboutSection() {
         <div>
           <p className="inline-flex items-center gap-2 rounded-full bg-indigo-50 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-indigo-700 sm:text-[11px]">
             <span aria-hidden="true">⌘</span>
-            Why a Computer Science Graduate?
+              A structured approach to STEM
           </p>
           <h2
             className="mt-4 max-w-2xl text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-4xl"
             id="about-title"
           >
-            An analytical, algorithmic approach to learning STEM
+            Clear, structured support for STEM
           </h2>
           <p className="mt-4 max-w-3xl text-sm leading-6 text-slate-600 sm:text-[15px] sm:leading-7">
             My Computer Science background from Punjab University’s PUCIT
-            brings together mathematical thinking and structured problem
-            solving. I use that perspective to break difficult topics into
-            clear, manageable steps and help students understand how the ideas
-            connect.
+            informs a structured, analytical approach to each lesson. I break
+            difficult topics into clear, manageable steps and help students
+            understand how the ideas connect.
           </p>
 
           <div className="mt-7 grid gap-x-7 gap-y-6 sm:grid-cols-2">

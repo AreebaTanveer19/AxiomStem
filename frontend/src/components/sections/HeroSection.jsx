@@ -27,8 +27,8 @@ function HeroSection() {
             </span>
           </h1>
           <p className="mt-6 max-w-xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
-            Personalized online tutoring from a Computer Science graduate.
-            Turn difficult ideas into clear, step-by-step understanding.
+            Personalized online tutoring with 5+ years of experience. Turn
+            difficult ideas into clear, step-by-step understanding.
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-3">
             <ButtonLink href="#register">

@@ -20,8 +20,8 @@ function SiteFooter() {
             </a>
             <p className="mt-3 max-w-xs text-[10px] leading-[1.55] text-slate-400">
               1-on-1 online Mathematics, Physics, Chemistry, and Computer
-              Science tutoring for international students. Analytical clarity
-              taught by a Computer Science graduate.
+              Science tutoring for international students, with clear
+              explanations and 5+ years of tutoring experience.
             </p>
             <p className="mt-3 inline-flex items-center gap-2 rounded-md border border-emerald-500/25 bg-emerald-500/5 px-2 py-1 text-[9px] font-medium tracking-wide text-emerald-300">
               <span
