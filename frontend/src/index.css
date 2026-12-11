@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+.hero-grid {
+  background-color: #0b1120;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+    radial-gradient(ellipse at 86% 20%, rgba(79, 70, 229, 0.22), transparent 34%),
+    radial-gradient(ellipse at 7% 85%, rgba(14, 116, 144, 0.12), transparent 38%);
+  background-size:
+    32px 32px,
+    32px 32px,
+    auto,
+    auto;
+}
+
+.hero-title-gradient {
+  background: linear-gradient(95deg, #a5b4fc 0%, #7dd3fc 52%, #5eead4 100%);
+  background-clip: text;
+  color: transparent;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.tutor-profile-card {
+  background: linear-gradient(135deg, #0f172a 0%, #10172c 58%, #1e1b4b 100%);
+}
+
+@media (min-width: 56rem) {
+  .about-layout {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    gap: 2.5rem;
+  }
+}
+
+.registration-section {
+  background-color: #0b1120;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    radial-gradient(ellipse at 87% 14%, rgba(79, 70, 229, 0.16), transparent 38%);
+  background-size:
+    32px 32px,
+    32px 32px,
+    auto;
+}
+
+.registration-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 2rem;
+}
+
+@media (min-width: 56rem) {
+  .registration-layout {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: 2rem;
+  }
+}
+
+.site-footer {
+  background-color: #020617;
+  color: #cbd5e1;
+}
+
+.site-footer-content {
+  width: 100%;
+  max-width: 50rem;
+  margin-inline: auto;
+  padding: 2.25rem 1.25rem 1rem;
+}
+
+.site-footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+}
+
+.site-footer-link {
+  color: #cbd5e1;
+  font-size: 10px;
+  line-height: 1.5;
+  transition: color 150ms ease;
+}
+
+.site-footer-link:hover {
+  color: #a5b4fc;
+}
+
+.site-footer-link:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #a5b4fc;
+  outline-offset: 3px;
+}
+
+.site-footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+  border-top: 1px solid #1e293b;
+  padding-top: 1rem;
+  color: #64748b;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+@media (min-width: 56rem) {
+  .site-footer-content {
+    padding-inline: 0;
+  }
+
+  .site-footer-main {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.75fr) minmax(0, 1fr);
+    gap: 1.75rem;
+  }
+
+  .site-footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
